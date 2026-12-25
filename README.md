@@ -50,3 +50,7 @@ bash run_all.sh
 ```
 
 Splits are generated from the seeds and are subject-disjoint. The device is chosen automatically (Apple GPU, CUDA, or CPU) and can be set with `HAR_DEVICE`. Results can differ slightly between devices.
+
+## License
+
+The code is released under the MIT License. The datasets have their own licenses.
