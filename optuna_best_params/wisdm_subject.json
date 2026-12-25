@@ -1,0 +1,29 @@
+{
+  "study_name": "lcmafhar_wisdm_subject_macro_f1_minus_ece",
+  "dataset": "wisdm",
+  "protocol": "subject",
+  "split_seed": 42,
+  "objective_mode": "macro_f1_minus_ece",
+  "best_value": 0.7158311931400196,
+  "best_trial_number": 1,
+  "best_params": {
+    "hidden_dim": 128,
+    "dropout": 0.12276805754484783,
+    "modality_dropout_p": 0.2372213843133333,
+    "n_blocks": 5,
+    "kernel_size": 3,
+    "classifier_mult": 1,
+    "fusion": "meanvar",
+    "loss_type": "cross_entropy",
+    "use_weighted_loss": false,
+    "focal_gamma": 1.8200654190149195,
+    "label_smoothing": 0.018485445552552705,
+    "learning_rate": 0.0018258230439200246,
+    "weight_decay": 0.0007365344466688367,
+    "batch_size": 64,
+    "grad_clip_norm": 2.804685587557792,
+    "optimizer": "adamw",
+    "use_variance": true,
+    "use_mask": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "study_name": "lcmafhar_uci_har_subject_macro_f1_minus_ece",
+  "dataset": "uci_har",
+  "protocol": "subject",
+  "split_seed": 42,
+  "objective_mode": "macro_f1_minus_ece",
+  "best_value": 0.9678928979888106,
+  "best_trial_number": 35,
+  "best_params": {
+    "hidden_dim": 128,
+    "dropout": 0.12217719129474408,
+    "modality_dropout_p": 0.21598952405718042,
+    "n_blocks": 5,
+    "kernel_size": 5,
+    "classifier_mult": 1,
+    "fusion": "concat",
+    "loss_type": "cross_entropy",
+    "use_weighted_loss": false,
+    "focal_gamma": 1.5568642697354376,
+    "label_smoothing": 0.00013636187764065784,
+    "learning_rate": 0.001102808858329729,
+    "weight_decay": 0.0019496105094485077,
+    "batch_size": 64,
+    "grad_clip_norm": 2.986194034328728,
+    "optimizer": "adamw",
+    "use_variance": true,
+    "use_mask": true
+  }
+}
